@@ -1,4 +1,17 @@
 package in.balu.dto;
 
-public class FavouriteDTO {
+import lombok.*;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class FavouriteDto {
+
+    private Integer userId;
+
+    private Long productId;
+
+    private UserDto userDto;
 }
